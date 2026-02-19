@@ -1,24 +1,72 @@
-.main{
-    width: auto;
-    height: auto;
-    margin: 0;
 
-    color:white;
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+html{
+    background-color: #2B2D31;
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
 }
 
-
-div{
-    background-color: white;
-    border-radius: 30px;
-    align-content: center;
+h1{
+    color: white;
     text-align: center;
-    padding: 0;
-    background-color: #2B2D31;
+    margin-top: 5vw;
+}
+
+.results{
+    display:flex ;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    color: white;
+}
+
+.card{
+    background: rgb(31,31,31);
+    border: 2px solid rgb(45,45,45);
+    border-radius: 8px;
+    width: 180px;
+    padding: 10px;
+    text-align: center;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 8px;
 }
 
 .search{
-    
+    display: flex;
+    gap: 3vw;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5vw;
+}
+
+input{
+    border: none;
+    height: 3vw;
+    width: 20vw;
+    border-radius: 2px;
     margin-bottom: 5vw;
+}
+
+#searchBtn{
+    border: none;
+    height: 3vw;
+    width: 10vw;
+    border-radius: 2px;
+    margin-bottom: 5vw;
+    background-color: seagreen;
+    color: white;
+}
+
+#searchBtn:hover{
+    background-color: rgb(46, 138, 46);
+    cursor: pointer;
+}
+
+#searchBtn:active{
+    background-color: rgb(46, 138, 46);
+    transform: translateY(-2px);
 }
